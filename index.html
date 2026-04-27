@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Mini OLX Pro</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div class="container">
+  <h1>Mini OLX Pro</h1>
+
+  <div class="form">
+    <input type="text" id="title" placeholder="Item name" />
+    <input type="number" id="price" placeholder="Price" />
+
+    <select id="category">
+      <option value="Electronics">Electronics</option>
+      <option value="Vehicles">Vehicles</option>
+      <option value="Furniture">Furniture</option>
+      <option value="Others">Others</option>
+    </select>
+
+    <input type="file" id="image" accept="image/*" />
+
+    <button onclick="addItem()">Post Ad</button>
+  </div>
+
+  <input type="text" id="search" placeholder="Search items..." oninput="renderItems()" />
+
+  <div id="listings"></div>
+
+  <footer>
+    <p>© 2026 Lachu Man Sangraula. All Rights Reserved.</p>
+  </footer>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
